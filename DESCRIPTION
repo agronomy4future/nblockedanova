@@ -1,0 +1,17 @@
+Package: nblockedanova
+Title: Sample Size Calculation for Blocked and Multi-Factor ANOVA Designs
+Version: 0.0.0.9000
+Authors@R: 
+    person("JK", "Kim", , "kimjk@agronomy4future.com", role = c("aut", "cre"))
+Description: Provides functions for power-based sample size estimation in blocked 
+    experimental designs, including one-way and multi-factor analysis of 
+    variance (ANOVA). The package supports fixed block structures, unbalanced 
+    designs, and estimation of required replication per experimental plot for 
+    main effects and interactions. Effect size calculations are data-driven 
+    and based on variance among blocks and within the finest experimental 
+    units, making the methods suitable for agricultural, biological, and 
+    field-based experiments.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
